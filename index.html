@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark-mode">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="#">Portofolio</a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-item">Beranda</a></li>
+          <li><a href="#about" class="nav-item">About</a></li>
+          <li><a href="#projects" class="nav-item">Project</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
+        <div class="theme-toggle" id="themeToggle">
+          <i class="fas fa-sun" id="theme-icon"></i>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-bg-shape-1"></div>
+        <div class="hero-bg-shape-2"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">Kreativitas dalam Setiap Baris</h1>
+          <p class="hero-desc">
+            Saya seorang pengembang & desainer yang fokus pada pengalaman
+            pengguna, antarmuka modern, dan teknologi mutakhir. Siap
+            menghadirkan ide Anda ke ranah digital.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Lihat Karya</a>
+            <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-wrapper">
+            <div class="about-text">
+              <h2>Kreatif. Analitis. <br />Kolaboratif.</h2>
+              <p>
+                Saya percaya bahwa desain yang baik adalah perpaduan antara
+                estetika dan fungsionalitas. Saya dangat berharap dapat membantu
+                mewujudkan produk digital yang bermakna.
+              </p>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-item" style="--color: #ff6b6b">UI/UX</div>
+              <div class="skill-item" style="--color: #4ecdc4">Figma</div>
+              <div class="skill-item" style="--color: #ffe66d">HTML5</div>
+              <div class="skill-item" style="--color: #ff9f1c">CSS3</div>
+              <div class="skill-item" style="--color: #f72585">Python</div>
+              <div class="skill-item" style="--color: #c3423f">PHP</div>
+              <div class="skill-item" style="--color: #5e60ce">MySQL</div>
+              <div class="skill-item" style="--color: #06d6a0">JavaScript</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <div class="container">
+          <div class="section-header">
+            <h2>Proyek Unggulan</h2>
+            <div class="divider"></div>
+          </div>
+          <div class="projects-grid">
+            <div class="project-card" style="--card-accent: #ff6b6b">
+              <div class="project-icon"><i class="fas fa-database"></i></div>
+              <h3>Sistem Data Siswa</h3>
+              <p>
+                Aplikasi manajemen data siswa berbasis web dengan fitur CRUD.
+                Dibangun menggunakan PHP & MySQL.
+              </p>
+              <div class="project-tech"><span>PHP</span><span>MySQL</span></div>
+            </div>
+            <div class="project-card" style="--card-accent: #4ecdc4">
+              <div class="project-icon"><i class="fas fa-gamepad"></i></div>
+              <h3>Flappy Bird Game</h3>
+              <p>
+                Game platform 2D interaktif menggunakan JavaScript Canvas,
+                dengan pilihan berbagai musim, grafik yang menarik, dan efek
+                suara yang menghibur.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>Canvas</span><span>CSS</span>
+              </div>
+            </div>
+            <div class="project-card" style="--card-accent: #ffe66d">
+              <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+              <h3>Web Survei Interaktif</h3>
+              <p>
+                Platform survei modern dengan visualisasi real-time, analisis
+                data, dan export laporan. Responsif dan user-friendly.
+              </p>
+              <div class="project-tech">
+                <span>laravel</span><span>css</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2>Hubungi Saya</h2>
+            <div class="divider"></div>
+          </div>
+          <div class="contact-grid">
+            <a href="mailto:satria13928@gmail.com" class="contact-card-new">
+              <div class="contact-card-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h3>Email</h3>
+              <p>satria13928@gmail.com</p>
+              <span class="contact-card-link">Kirim Pesan</span>
+            </a>
+            <a
+              href="https://wa.me/6285967117853"
+              target="_blank"
+              class="contact-card-new"
+            >
+              <div class="contact-card-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <h3>WhatsApp</h3>
+              <p>+62 859 6711 7853</p>
+              <span class="contact-card-link">Chat Sekarang</span>
+            </a>
+            <a
+              href="https://github.com/utami13-ui"
+              target="_blank"
+              class="contact-card-new"
+            >
+              <div class="contact-card-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <h3>GitHub</h3>
+              <p>/utami13-ui</p>
+              <span class="contact-card-link">Lihat Repo</span>
+            </a>
+            <a
+              href="https://www.instagram.com/sat__.u?igsh=MWdlcXdsbXdycWZtag=="
+              target="_blank"
+              class="contact-card-new"
+            >
+              <div class="contact-card-icon">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <h3>Instagram</h3>
+              <p>@sat__.u</p>
+              <span class="contact-card-link">Kunjungi</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
